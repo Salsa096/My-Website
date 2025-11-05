@@ -1,0 +1,44 @@
+body{
+    background-color: azure;
+    font-family: "Libertinus Serif", serif;
+
+}
+h1{
+    text-align: center;
+    font-size: 60px;
+    margin-bottom: 70px;
+}
+.grid-container{
+    display: grid;
+    grid-template-columns: auto auto;
+    margin: 0px 30px;
+}
+
+.grid-item{
+    border:1px solid black;
+    display:flex;
+    align-items: center;
+    padding: 30px;
+}
+
+img{
+    width: 250px;
+}
+
+h2{
+    font-style: oblique;
+    text-shadow: 2px 2px 5px black;
+}
+
+button{
+    border: none;
+    border-radius: 15px;
+    background-color: rgb(148, 51, 116);
+    color: rgb(233, 225, 231);
+    cursor: pointer;
+    padding: 10px 10px;
+}
+
+button:hover{
+    background-color: rgb(89, 82, 87);
+}

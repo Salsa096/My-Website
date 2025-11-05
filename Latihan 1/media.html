@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Media</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+</head>
+<style>
+    body{
+        background-color: #c5bbb8;
+        font-family: "Pacifico", cursive;
+        padding: 20px;
+        text-align: center;
+        color: rgb(238, 228, 216);
+    }
+
+    div{
+        background-color: rgb(153, 133, 133);
+        padding: 20px;
+        width: 80%;
+        margin: 20px auto;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgb(237, 226, 212)
+    }
+
+    button {
+        background-color: rgb(248, 238, 238);
+        color: #979493;
+        border: none;
+        border-radius: 20px;
+        padding: 5px 15px;
+        font-weight: 600;
+        cursor: pointer;
+        margin: 10px;
+        transition: all 0.3s ease;
+    }
+    button:hover {
+        background-color: rgb(87, 89, 89);
+        color: rgb(155, 152, 152);
+        transform: scale(1.05);
+    }
+
+    video, iframe {
+        border-radius: 15px;
+        box-shadow: 0 3px 8px rgb(190, 188, 186);
+    }
+</style>
+<body>
+    <div>
+        <h1>Audio</h1>
+        <audio controls>
+            <source src="Media/Video Motivasi 3 Menit Ini Akan Mengubah Hidup Anda 😊 - Heart Touching Films - Bahasa Indonesia.mp3"type="audio/mpeg">
+
+        </audio>
+    </div>
+
+    <div>
+        <h1>Video Motivasi</h1>
+        <video controls width="400px" id="videoMotivasi">
+            <source type="video/mp4" src="Media/Video Motivasi 3 Menit Ini Akan Mengubah Hidup Anda 😊.mp4">
+        </video>
+
+        <br>
+        <button onclick="playPouse()">play/pouse</button>
+        <button onclick="zoom()">zoom</button>
+        <button onclick="normal()">normal</button>
+        <button onclick="kecil()">kecil</button>
+    </div>
+
+    <div>
+        <h1>video youtube</h1>
+        <iframe width="400" height="315" src="https://www.youtube.com/embed/8yBu7OJx4Ts?si=9Ef9mgX0HnYAg-_W" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <script>
+       var video2 = document.getElementById("videoMotivasi");
+
+    function playPouse(){
+        if(video2.paused){
+            video2.play();
+        } else {
+        video2.pause();
+        }
+    }
+
+    function zoom(){
+        video2.width = 800;
+    }
+
+    function normal(){
+        video2.width = 400;
+    }
+
+    function kecil(){
+        video2.width = 200;
+    }
+    </script>
+</body>
+</html>
